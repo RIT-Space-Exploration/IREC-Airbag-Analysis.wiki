@@ -5,11 +5,11 @@ As stated in the README.md file, this script is the solution to a linear second-
 
 ### The Equation ###
 
-m*a + r*v + s*x = 0
+ma + rv + sx = 0
 
 or
 
-m*x" + r*x' + s*x = 0
+mx" + rx' + sx = 0
 
 ## The Inputs ##
 
@@ -26,6 +26,8 @@ The spring coefficient (sometimes referred to as stiffness) is the "fight" that 
 The time to rest indicates how long it takes the system from the initial contact to come to rest, the moment before the "spring" rebounds (expansion). This is a difficult number to accurately determine, but the overall solution is not sensitive to this value. Thus, an approximation based on empirical data is sufficient. 
 
 The impact velocity is very important. The solution to this system is heavily dependent on that. Therefore, it is a good idea to lockdown the desired impact velocity because if one must change it after a design has been completed, it could require a full design change. 
+
+## Relating Inputs to Mechanical Properties ##
 
 The spring and dampening coefficients are determined by the mechanical properties of the airbags. The spring coefficient is directly related to the amount of layers and toughness of the fabric. The dampening coefficient is related to those in addition to how they react over time. Unfortunately, these coefficients must either be found through through finite element analysis or testing. These coefficients are a function of geometry, thus empirical data will not be very accurate if the system is odd. 
 
